@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "Realme Narzo 70x 5G",
+        "sellingprice": 13499,
+        "originalprice": 14999,
+        "quantity": 1,
+        "image": "https://cdn.beebom.com/mobile/2024/02/Realme-Narzo-70-Pro-1.png"
+    },
+    {
+        "id": 2,
+        "name": "Vivo T4X 5G",
+        "sellingprice": 15499,
+        "originalprice": 17999,
+        "quantity": 1,
+        "image": "https://img-prd-pim.poorvika.com/product/Vivo-t4x-5g-marine-blue-256gb-8gb-ram-Front-Back-View.png"
+    }
+]

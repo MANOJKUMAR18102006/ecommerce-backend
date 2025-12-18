@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Realme Narzo 70x 5G",
+    "sellingprice": 13499,
+    "originalprice": 14999,
+    "image": "https://cdn.beebom.com/mobile/2024/02/Realme-Narzo-70-Pro-1.png"
+  },
+  {
+    "id": 2,
+    "name": "Vivo T4X 5G",
+    "sellingprice": 15499,
+    "originalprice": 17999,
+    "image": "https://img-prd-pim.poorvika.com/product/Vivo-t4x-5g-marine-blue-256gb-8gb-ram-Front-Back-View.png"
+  },
+  {
+    "id": 3,
+    "name": "Redmi Note 14 5G",
+    "sellingprice": 15425,
+    "originalprice": 16999,
+    "image": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/312111_0_ppy4au.png"
+  },
+  {
+    "id": 4,
+    "name": "OnePlus Nord CE 3 Lite 5G",
+    "sellingprice": 17750,
+    "originalprice": 18999,
+    "image": "https://m.media-amazon.com/images/I/61QRgOgBx0L.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Vivo Y19 Series",
+    "sellingprice": 17999,
+    "originalprice": 19999,
+    "image": "https://aspireinnovate.in/cdn/shop/files/71tqCUlv-xL._SL1500_1080x1080.jpg?v=1746253177"
+  },
+  {
+    "id": 6,
+    "name": "Infinix GT 30 Pro 5G",
+    "sellingprice": 20499,
+    "originalprice": 22499,
+    "image": "https://www.mobiledokan.co/wp-content/uploads/2025/08/Infinix-GT-30-Pulse-Green.webp"
+  }
+]
