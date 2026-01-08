@@ -25,6 +25,20 @@ app.get("/profile",authMiddleware,async(req,res)=>{
     res.status(200).json({message:"Profile" ,userData:user})
 })
 
+app.put("/profile/update",authMiddleware,async(req,res)=>{
+    try{
+        const {profilePic, address} = req.body;
+        const user = await User.findByIdAndUpdate(
+            req.userData.id,
+            {profilePic, address},
+            {new: true}
+        ).select("-password");
+        res.status(200).json({message:"Profile updated successfully", userData:user});
+    }catch(err){
+        res.status(500).json({error:"Failed to update profile"});
+    }
+})
+
 
 app.use("/products",productsRouter)
 app.use("/carts",authMiddleware,cartsRouter);
